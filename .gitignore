@@ -1,0 +1,4 @@
+﻿pet-runs/
+*.tmp
+.DS_Store
+Thumbs.db
